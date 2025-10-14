@@ -1,3 +1,4 @@
+/* === Reset dan dasar === */
 * {
   margin: 0;
   padding: 0;
@@ -13,12 +14,13 @@ body {
   height: 100vh;
 }
 
+/* === Kartu utama === */
 .card {
   background: #fae8cc;
   width: 340px;
   padding: 30px 25px;
   border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
   text-align: center;
   transition: transform 0.3s ease;
 }
@@ -27,18 +29,20 @@ body {
   transform: translateY(-5px);
 }
 
-.logo-container {
+/* === Bagian logo universitas === */
+#logo-section {
   display: flex;
   justify-content: center;
   margin-bottom: 10px;
 }
 
-.logo {
+#logo-section .logo {
   width: 150px;
   height: auto;
 }
 
-.profile-image img {
+/* === Foto profil === */
+#profile-image img {
   width: 100px;
   height: 100px;
   border-radius: 50%;
@@ -47,71 +51,79 @@ body {
   margin-bottom: 15px;
 }
 
-h2 {
+/* === Biodata dasar === */
+#biodata h2 {
   font-size: 20px;
   color: #222;
   margin-bottom: 5px;
 }
 
-.role {
+#biodata .role {
   font-size: 14px;
   color: black;
   margin-bottom: 20px;
 }
 
-.stats {
+/* === Info akademik === */
+#academic-info {
   display: flex;
   justify-content: space-between;
   margin-bottom: 20px;
 }
 
-.stats div {
+#academic-info div {
   text-align: center;
 }
 
-.stats h3 {
+#academic-info h3 {
   font-size: 16px;
   color: #7b1e2e;
 }
 
-.stats p {
+#academic-info p {
   font-size: 12px;
   color: black;
 }
 
-.desc {
+/* === Deskripsi tambahan === */
+#description {
   font-size: 13px;
   color: black;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.socials {
+/* === Media sosial === */
+#social-links {
   display: flex;
   justify-content: center;
   gap: 15px;
   margin-bottom: 20px;
 }
 
-.socials img {
+#social-links img {
   width: 25px;
   height: 25px;
-  transition: transform 0.2
-  
+  transition: transform 0.2s ease;
 }
 
-.socials img:hover {
+#social-links img:hover {
   transform: scale(1.1);
 }
 
-.btn {
+/* === Tombol profil === */
+#portfolio-link .btn {
   color: #7b1e2e;
+  border: 2px solid #7b1e2e;
+  padding: 8px 18px;
   border-radius: 25px;
   cursor: pointer;
   font-size: 14px;
-  transition: background-color 0.3s ease;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.btn:hover {
-  background-color: #5e1623;
+#portfolio-link .btn:hover {
+  background-color: #7b1e2e;
+  color: #fff;
 }
